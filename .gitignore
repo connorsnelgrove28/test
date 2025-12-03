@@ -1,0 +1,20 @@
+# Python/flask
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.env
+.pytest_cache/
+
+
+#Node / Vite 
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# Docker / Redis
+
+# Database
+instance/
